@@ -1,69 +1,61 @@
-// Personal projects. Only public repositories get a source link.
+// Apps on the App Store. Facts come from each app's store listing and README.
 module.exports = [
   {
     name: "Line by Line",
-    kind: "iOS · Web game",
-    blurb:
-      "A story game that teaches you to read code: Git, diffs, SQL, APIs, auth, Docker, and error messages. The web and iOS versions share one JavaScript engine.",
-    stack: ["SwiftUI", "JavaScriptCore", "JavaScript"],
-    links: [{ label: "Support", href: "/line-by-line/support/" }],
-    featured: true,
+    kind: "iOS · Education",
+    lede: "A night-shift game about reading code you didn't write.",
+    body: [
+      "Most of the code you are responsible for, you didn't write. It is a pull request from someone else, a stack trace at midnight, or whatever the AI just handed you. Line by Line teaches that skill.",
+      "You work the night shift at a delivery company whose software keeps breaking. Each floor teaches one thing, like what a diff is telling you or which line of an error message matters. Then it asks you to find it in real code. Tap the line that breaks. Pick the value that comes back.",
+      "It is a native SwiftUI app for iPhone and iPad. The game's rules run in a JavaScript engine inside the app.",
+    ],
+    facts: [
+      ["Content", "30 floors, 731 challenges, 12 incidents"],
+      ["Privacy", "No account, no network, no ads"],
+      ["Built with", "SwiftUI · JavaScriptCore"],
+      ["Platform", "iPhone and iPad, iOS 17 or later"],
+      ["Price", "Free · released Nov 2026"],
+    ],
+    store: "https://apps.apple.com/us/app/line-by-line-read-code/id6816521700",
+    links: [
+      { label: "Support", href: "/line-by-line/support/" },
+      { label: "Privacy", href: "/line-by-line/privacy/" },
+    ],
+    icon: "/apps/line-by-line-icon.jpg",
+    shots: [
+      { src: "/apps/line-by-line-1.jpg", alt: "Line by Line title screen: Read the code you didn't write" },
+      { src: "/apps/line-by-line-2.jpg", alt: "The tower: 30 floors and 731 challenges to climb" },
+      { src: "/apps/line-by-line-3.jpg", alt: "A question asking what the name value is in a short function" },
+      { src: "/apps/line-by-line-4.jpg", alt: "An incident to work: tap the line of a browser error that matters first" },
+    ],
   },
   {
-    name: "GomiQuest",
-    kind: "iOS app",
-    blurb:
-      "A litter-pickup game. Log what you collect, map your cleanup routes, and level up. Data stays on the phone.",
-    stack: ["SwiftUI", "SwiftData", "MapKit"],
-    links: [{ label: "Support", href: "/gomiquest/support/" }],
-    featured: true,
-  },
-  {
-    name: "Mecha Kit Tracker",
-    kind: "iOS app",
-    blurb:
-      "Tracks Gunpla and other model kits: in the box, on the bench, or built. Includes a catalog of about 1,900 kits.",
-    stack: ["SwiftUI"],
-    links: [],
-  },
-  {
-    name: "Cursor Story",
-    kind: "macOS menu bar",
-    blurb:
-      "Draws your mouse movements over the day as a light trail on the desktop. Export it as an image.",
-    stack: ["Swift"],
-    links: [{ label: "Source", href: "https://github.com/mattkhovis/cursor-story" }],
-  },
-  {
-    name: "Horological Heartbeat",
-    kind: "macOS menu bar",
-    blurb:
-      "A menu bar clock that ticks like a mechanical watch. Syncs over NTP and shows clock drift.",
-    stack: ["Swift", "NTP"],
-    links: [{ label: "Source", href: "https://github.com/mattkhovis/Horological-Heartbeat" }],
-  },
-  {
-    name: "Hand-Cranked Scrolling",
-    kind: "Browser extension",
-    blurb:
-      "A joke extension. Turn a crank to scroll down. Stop turning and the page slides back up.",
-    stack: ["JavaScript"],
-    links: [{ label: "Source", href: "https://github.com/mattkhovis/hand-cranked-scrolling" }],
-  },
-  {
-    name: "Manual File Shredder",
-    kind: "Desktop widget",
-    blurb:
-      "A joke app. To delete a file, drop it in a paper shredder and turn the handle.",
-    stack: ["Electron"],
-    links: [],
-  },
-  {
-    name: "ProcrastinAI",
-    kind: "Web app",
-    blurb:
-      "A joke app. Enter a task and get an endless tree of side quests, with XP and achievements.",
-    stack: ["Next.js", "React", "Tailwind"],
-    links: [],
+    name: "Shiplog",
+    kind: "iOS · Developer tools",
+    lede: "A ship's log for your code.",
+    body: [
+      "Name a GitHub repository and every day gets a page: what you committed, which pull requests merged, when CI failed, and what your coding agents did while you were away. Then you add what GitHub can't know: what you were thinking, what you tried, and what's next.",
+      "It also tracks the one bug you can't kill. Tie it to a GitHub issue, log each attempt, and the white whale sinks when the issue closes. A weekly sea chart, a standup written from the log, and Markdown reports sit on top.",
+      "The look is a whaling log from Moby Dick: engraved line art on night-sea navy, with brass and sea-glass accents.",
+    ],
+    facts: [
+      ["Reads", "GitHub, read-only. A token is optional and stays in the Keychain"],
+      ["Privacy", "No account. Data Not Collected"],
+      ["Built with", "SwiftUI · WidgetKit · App Intents"],
+      ["Platform", "iPhone and iPad, iOS 17 or later"],
+      ["Price", "Free · released Nov 2026"],
+    ],
+    store: "https://apps.apple.com/us/app/shiplog-dev-journal/id6835615524",
+    links: [
+      { label: "Support", href: "/shiplog/support/" },
+      { label: "Privacy", href: "/shiplog/privacy/" },
+    ],
+    icon: "/apps/shiplog-icon.jpg",
+    shots: [
+      { src: "/apps/shiplog-1.jpg", alt: "Shiplog's daily page with commits, merges, the day's course, and a captain's note" },
+      { src: "/apps/shiplog-2.jpg", alt: "The white whale: a flaky test tracked with harpoon attempts and sightings" },
+      { src: "/apps/shiplog-3.jpg", alt: "The voyage: a week of merges and CI runs drawn as a sea chart" },
+      { src: "/apps/shiplog-4.jpg", alt: "The index: a month calendar of log pages with search" },
+    ],
   },
 ];

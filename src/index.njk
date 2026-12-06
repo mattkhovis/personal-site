@@ -201,18 +201,35 @@ charts: true
   <div class="wrap">
     <header class="sec-head">
       <p class="sec-head__tag"><span class="sec-head__num">04</span>Hangar</p>
-      <h2 id="projects-h">Side projects</h2>
+      <h2 id="projects-h">Apps I've shipped</h2>
+      <p class="sec-head__intro">Two apps on the App Store. Both are free.</p>
     </header>
-    <div class="projects">
-      {% for p in projects %}
-      <article class="project panel{% if p.featured %} project--featured{% endif %}">
-        <p class="project__bar"><span>Unit {{ "0" if loop.index < 10 }}{{ loop.index }}</span><span>{{ p.kind }}</span></p>
-        <h3>{{ p.name }}</h3>
-        <p class="project__blurb">{{ p.blurb }}</p>
-        <ul class="chips" aria-label="Stack">{% for s in p.stack %}<li>{{ s }}</li>{% endfor %}</ul>
-        {% if p.links.length %}
-        <p class="project__links">{% for l in p.links %}<a href="{{ l.href }}"{% if l.href.startsWith('http') %} rel="noopener"{% endif %}>{{ l.label }} <span aria-hidden="true">→</span></a>{% endfor %}</p>
-        {% endif %}
+    <div class="apps">
+      {% for a in projects %}
+      <article class="app panel project--featured">
+        <p class="project__bar"><span>App {{ "0" if loop.index < 10 }}{{ loop.index }}</span><span>{{ a.kind }}</span></p>
+        <div class="app__main">
+          <div class="app__text">
+            <div class="app__head">
+              <img class="app__icon" src="{{ a.icon }}" alt="" width="96" height="96" loading="lazy" />
+              <div>
+                <h3>{{ a.name }}</h3>
+                <p class="app__lede">{{ a.lede }}</p>
+              </div>
+            </div>
+            <div class="app__body">{% for para in a.body %}<p>{{ para }}</p>{% endfor %}</div>
+            <div class="cta app__cta">
+              <a class="btn btn--primary" href="{{ a.store }}" rel="noopener">View on the App Store</a>
+            </div>
+            <p class="project__links">{% for l in a.links %}<a href="{{ l.href }}">{{ l.label }} <span aria-hidden="true">→</span></a>{% endfor %}</p>
+          </div>
+          <dl class="spec__rows spec__rows--single app__facts">
+            {% for f in a.facts %}<div><dt>{{ f[0] }}</dt><dd>{{ f[1] }}</dd></div>{% endfor %}
+          </dl>
+        </div>
+        <ul class="app__shots" aria-label="{{ a.name }} screenshots">
+          {% for sh in a.shots %}<li><img src="{{ sh.src }}" alt="{{ sh.alt }}" width="420" height="913" loading="lazy" /></li>{% endfor %}
+        </ul>
       </article>
       {% endfor %}
     </div>

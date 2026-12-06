@@ -511,6 +511,31 @@ strong { font-weight: 600; }
 .project__links a { text-decoration: none; }
 .project__links a:hover { text-decoration: underline; }
 
+/* ---------- Apps ---------- */
+.apps { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; }
+.app { min-width: 0; padding: 0 0 clamp(20px, 3vw, 28px); }
+.app__text { min-width: 0; }
+.app .project__bar { margin: 0; }
+.app__main { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; padding: 24px 20px 0; align-items: start; }
+@media (min-width: 900px) { .app__main { grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: 40px; padding: 28px 28px 0; } }
+.app__head { display: flex; align-items: center; gap: 16px; margin-bottom: 18px; }
+.app__icon { width: 72px; height: 72px; flex: none; border-radius: 22.4%; border: 1px solid var(--line); }
+@media (min-width: 720px) { .app__icon { width: 88px; height: 88px; } }
+.app__head h3 { font: 700 clamp(38px, 5vw, 56px)/0.95 var(--display); text-transform: uppercase; letter-spacing: 0.01em; }
+.app__lede { font: 500 17px/1.35 var(--sans); color: var(--ink-2); margin-top: 6px; }
+.app__body { display: grid; gap: 12px; }
+.app__body p { color: var(--ink-2); font-size: 16px; line-height: 1.65; max-width: 62ch; }
+.app__cta { margin-top: 22px; }
+.app__text .project__links { margin-top: 16px; }
+.app__facts { margin: 0; }
+.app__shots { display: flex; gap: 14px; margin: 28px 0 0; padding: 4px 20px 6px; overflow-x: auto; scroll-snap-type: x proximity; }
+.app__shots li { flex: 0 0 min(62vw, 250px); scroll-snap-align: start; }
+.app__shots img { width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--line); background: var(--tint); }
+@media (min-width: 900px) {
+  .app__shots { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); overflow: visible; padding: 4px 28px 6px; margin-top: 32px; }
+  .app__shots li { flex: none; }
+}
+
 /* ---------- Service record ---------- */
 .record { border-top: 2px solid var(--ink); }
 .record__item { display: grid; grid-template-columns: auto 1fr; gap: 6px 16px; padding: 22px 0; border-bottom: 1px solid var(--line); }
