@@ -58,4 +58,33 @@ module.exports = [
       { src: "/apps/shiplog-4.jpg", alt: "The index: a month calendar of log pages with search" },
     ],
   },
+  {
+    name: "Palate",
+    kind: "iOS · Food & Drink",
+    lede: "Dinner for everyone, even when everyone eats differently.",
+    body: [
+      "Palate is a meal planner for families with allergies, picky eaters and different diets. Say what each person can't or won't eat, and it finds dinners that work for the whole table and suggests swaps for the ones that almost do.",
+      "Point the camera at an ingredients list or a restaurant menu to see who can eat what. It catches the hidden names too: whey is milk, semolina is wheat. For sensitive eaters there are safe foods, texture preferences and a way to try new food in small steps.",
+      "The AI chef runs on the phone with Apple Intelligence, so family details never go to a server.",
+    ],
+    facts: [
+      ["Free", "Every allergy and food-rule check, and label and menu scanning"],
+      ["Privacy", "No account, no ads, no tracking"],
+      ["Built with", "Apple Intelligence · CloudKit · WidgetKit"],
+      ["Platform", "iPhone and iPad, iOS 26 or later"],
+      ["Price", "Free, optional Palate Plus · released Dec 2026"],
+    ],
+    store: "https://apps.apple.com/us/app/palate-family-meal-planner/id6838452428",
+    links: [
+      { label: "Support", href: "/palate/support/" },
+      { label: "Privacy", href: "/palate/privacy/" },
+    ],
+    icon: "/apps/palate-icon.jpg",
+    shots: [
+      { src: "/apps/palate-1.jpg", alt: "Palate home screen: who is eating tonight and a dinner that fits everyone" },
+      { src: "/apps/palate-2.jpg", alt: "A scanned food label flagged as not safe for one person because it contains shrimp" },
+      { src: "/apps/palate-3.jpg", alt: "Ingredient swaps offered for ricotta so the recipe works for everyone" },
+      { src: "/apps/palate-4.jpg", alt: "A week of planned dinners with cooking time per day" },
+    ],
+  },
 ];
